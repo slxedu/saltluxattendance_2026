@@ -1169,7 +1169,7 @@ body[data-theme="dark"] .wfoot { background:#0d1a2d; border-color:#294565; }
 body[data-theme="dark"] .calendar-hours { background:#123458; color:#71c4ff; }
 body[data-theme="dark"] .calendar-toggle { background:#101d31; border-color:#294565; color:#b8c9df; }
 
-.year-switcher { display:grid; grid-template-columns:1fr 1fr; gap:4px; padding:12px 18px; border-bottom:1px solid var(--border); }
+.year-switcher { display:grid; grid-template-columns:repeat(4, 1fr); gap:4px; padding:12px 18px; border-bottom:1px solid var(--border); }
 .year-link { display:flex; align-items:center; justify-content:center; min-height:32px; border:1px solid var(--border); border-radius:6px; color:var(--text2); font-size:11px; font-weight:700; text-decoration:none; }
 .year-link:hover { border-color:var(--cyan); color:var(--cyan); }.year-link.active { background:var(--cyan); border-color:var(--cyan); color:#fff; }
 body[data-theme="dark"] .year-switcher { border-color:#203451; }.year-link { background:var(--panel); }.year-link.active { background:#176fbc; border-color:#176fbc; }
@@ -1215,6 +1215,8 @@ body[data-theme="dark"] .note-input::placeholder { color:#6684a7; }
   <div class="year-switcher" aria-label="근태 연도 선택">
     <a class="year-link active" href="attendance_2026.html" aria-current="page">2026</a>
     <a class="year-link" href="attendance_2027.html">2027</a>
+    <a class="year-link" href="attendance_2028.html">2028</a>
+    <a class="year-link" href="attendance_2029.html">2029</a>
   </div>
   <div class="sidebar-user">
     <div class="user-avatar" id="sideAvatar">?</div>

@@ -7,9 +7,10 @@
 </head>
 <body>
   <script>
-    var target = new Date().getFullYear() >= 2027 ? 'attendance_2027.html' : 'attendance_2026.html';
+    var year = Math.min(2029, Math.max(2026, new Date().getFullYear()));
+    var target = 'attendance_' + year + '.html';
     window.location.replace(target);
   </script>
-  <p><a href="attendance_2026.html">2026 근태계획표</a> · <a href="attendance_2027.html">2027 근태계획표</a></p>
+  <p><a href="attendance_2026.html">2026</a> · <a href="attendance_2027.html">2027</a> · <a href="attendance_2028.html">2028</a> · <a href="attendance_2029.html">2029</a></p>
 </body>
 </html>
