@@ -1252,7 +1252,7 @@ body[data-theme="dark"] .year-switcher { border-color:#203451; }.year-link { bac
 <div class="sidebar" id="sidebar">
   <div class="sidebar-logo">
     <img class="logo-image" src="saltlux-logo.png" alt="Saltlux">
-    <div class="logo-sub">46H Attendance 2027</div>
+    <div class="logo-sub">45H Attendance 2027</div>
   </div>
   <div class="theme-switcher">
     <div class="theme-toggle" role="group" aria-label="?? ?? ??">
@@ -1306,7 +1306,7 @@ body[data-theme="dark"] .year-switcher { border-color:#203451; }.year-link { bac
 <div class="login-bg" id="loginScreen">
   <div class="login-box">
     <img class="login-logo-image" src="saltlux-logo.png" alt="Saltlux">
-    <div class="login-sub">2027 주 46시간 근로제 근태계획표</div>
+    <div class="login-sub">2027 주 45시간 근로제 근태계획표</div>
     <button class="google-btn" onclick="googleLogin()">
       <img src="https://www.gstatic.com/firebasejs/ui/2.0.0/images/auth/google.svg" width="20">
       Google 계정으로 로그인
@@ -1342,7 +1342,7 @@ var db = firebase.firestore();
 var auth = firebase.auth();
 var currentUser = null;
 var localCache = {};
-var TARGET_DAY = 46 / 5;
+var TARGET_DAY = 45 / 5;
 var Y = 2027;
 var M = Math.min(12, Math.max(1, new Date().getMonth() + 1));
 var currentView = 'home';
@@ -1853,7 +1853,7 @@ function renderDashboard(wmap,data){
         '<div class="prog-meta"><span>'+pct.toFixed(1)+'% 달성</span><span>목표 '+fhBig(mTarget)+'</span></div>'+
       '</div>'+
       '<div class="kpi-grid">'+
-        '<div class="kpi"><div class="kpi-label">주간 평균</div><div class="kpi-val" style="color:var(--cyan)">'+(wCount>0?fh(mTotal/wCount):'—')+'</div><div class="kpi-sub">목표 46:00</div></div>'+
+        '<div class="kpi"><div class="kpi-label">주간 평균</div><div class="kpi-val" style="color:var(--cyan)">'+(wCount>0?fh(mTotal/wCount):'—')+'</div><div class="kpi-sub">목표 45:00</div></div>'+
         '<div class="kpi"><div class="kpi-label">근무 주수</div><div class="kpi-val">'+wCount+'<span style="font-size:13px;color:var(--text3)">주</span></div><div class="kpi-sub">이번 달</div></div>'+
         '<div class="kpi"><div class="kpi-label">초과 주</div><div class="kpi-val" style="color:var(--red)">'+ov+'</div><div class="kpi-sub">목표 초과</div></div>'+
         '<div class="kpi"><div class="kpi-label">미달 주</div><div class="kpi-val" style="color:var(--amber)">'+un+'</div><div class="kpi-sub">목표 미달</div></div>'+
